@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+<div class="loader-wrapper">
+    <div class="loader"></div>
+</div>
+
+<div class="progress-bar"></div>
+
+<button id="back-to-top" class="back-to-top">
+    <i data-lucide="arrow-up"></i>
+</button>
+
+<div id="particles-js"></div>
+
+<nav>
+    <div class="logo">
+        <b>BOGDAN</b>
+    </div>
+    <div class="nav-links">
+        <a href="#about" data-i18n="nav.about">Despre</a>
+        <a href="#projects" data-i18n="nav.projects">Proiecte</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="nav-right">
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="ro">RO</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+    </div>
+</nav>
+
+<div class="hero">
+    <img src="img/eu.jpg" alt="Bogdan Maidanschi">
+    <h1>Maidanschi Bogdan</h1>
+    <p data-i18n="hero.subtitle">Student în Informatică, pasionat de programare și tehnologie.</p>
+    <a class="btn" href="CV.pdf" target="_blank" data-i18n="hero.cv">Descarcă CV</a>
+</div>
+
+<div class="theme-picker">
+    <button class="theme-picker-toggle" id="themePickerToggle">
+        <i data-lucide="palette"></i>
+    </button>
+    <div class="theme-picker-colors" id="themePickerColors">
+        <button class="color-option" data-color="blue" style="background: #4ea1ff" title="Blue"></button>
+        <button class="color-option" data-color="purple" style="background: #a78bfa" title="Purple"></button>
+        <button class="color-option" data-color="green" style="background: #4ade80" title="Green"></button>
+        <button class="color-option" data-color="pink" style="background: #f472b6" title="Pink"></button>
+        <button class="color-option" data-color="orange" style="background: #fb923c" title="Orange"></button>
+    </div>
+</div>
+
+<section id="about">
+    <h2 data-i18n="about.title">Despre mine</h2>
+    <p data-i18n="about.content">
+        Hey! mă numesc Bogdan și sunt din Republica Moldova.
+        Sunt student la Informatică, interesat de algoritmi, dezvoltare software 
+        și rezolvarea problemelor complexe. Îmi place să construiesc aplicații utile și să învăț 
+        continuu tehnologii noi.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 data-i18n="skills.title">Skills & Tools</h2>
+    <div class="skills-container">
+        <div class="skill-item">
+            <span>HTML/CSS</span>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <span>JavaScript</span>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 75%"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <span>React</span>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 50%"></div>
+            </div>
+        </div>
+        <div class="skill-item">
+            <span>Node.js</span>
+            <div class="skill-bar">
+                <div class="skill-progress" style="width: 55%"></div>
+            </div>
+        </div>
+        <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Figma</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Git</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">WordPress</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 data-i18n="projects.title">Proiecte</h2>
+    <div class="projects-grid">
+        <div class="card">
+            <div class="card-image">
+                <div class="image-placeholder">
+                    <img src="img/project/coffee.avif" alt="">
+                </div>
+            </div>
+            <div class="card-content">
+                <h3>Gestionarea unei cafenele</h3>
+                <p data-i18n="projects.project1.desc">Aplicație care ajută la gestionarea produselor unei cafenele.</p>
+                <div class="tech-stack">
+                    <span>Java</span>
+                    <span>JavaFX</span>
+                    <span>CSS</span>
+                </div>
+                <div class="card-links">
+                    <a href="https://github.com/Bogdan-html/Management-al-unei-cafenele.git" class="card-link">GitHub →</a>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <div class="image-placeholder">
+                    <img src="img/project/ai.jpg" alt="">
+                </div>
+            </div>
+            <div class="card-content">
+                <h3>Detector Text AI</h3>
+                <p data-i18n="projects.project2.desc">Aplicație pentru care permite prin prisma unui LLM antrenarea lui pentru a detecta de cine a fost scris un text.</p>
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <div class="card-links">
+                    <a href="https://bogdan-html.github.io/Detector-Text-AI/" class="card-link" data-i18n="projects.demo">Live Demo →</a>
+                    <a href="https://github.com/Bogdan-html/Detector-Text-AI.git" class="card-link">GitHub →</a>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-image">
+                <div class="image-placeholder">
+                    <img src="img/project/blog.jpg" alt="">
+                </div>
+            </div>
+            <div class="card-content">
+                <h3>My Blog - project</h3>
+                <p data-i18n="projects.project3.desc">Site personal construit cu HTML, CSS și JavaScript.</p>
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+                <div class="card-links">
+                    <a href="https://bogdan-html.github.io/My-Blog/" class="card-link" data-i18n="projects.demo">Live Demo →</a>
+                    <a href="https://github.com/Bogdan-html/My-Blog.git" class="card-link">GitHub →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CV Preview Section -->
+<section id="cv-preview">
+    <h2 data-i18n="cv.title">CV Preview</h2>
+    <div class="cv-container">
+        <embed src="CV.pdf" type="application/pdf" width="100%" height="600px" />
+    </div>
+    <div class="cv-download">
+        <a href="CV.pdf" download class="btn" data-i18n="cv.download">Download CV</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 data-i18n="contact.title">Let's connect</h2>
+    <p class="contact-text" data-i18n="contact.subtitle">Sunt mereu deschis la colaborări interesante și proiecte noi.</p>
+    
+    <!---
+    <div class="social-links">
+        <a href="#" class="social-icon" target="_blank" title="GitHub">
+            <i data-lucide="github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/bogdan-maidanschi-34a27a3b7/" class="social-icon" target="_blank" title="LinkedIn">
+            <i data-lucide="linkedin"></i>
+        </a>
+        <a href="#" class="social-icon" target="_blank" title="Twitter">
+            <i data-lucide="twitter"></i>
+        </a>
+        <a href="#" class="social-icon" target="_blank" title="Instagram">
+            <i data-lucide="instagram"></i>
+        </a>
+    </div>
+-->
+    <div class="contact-grid">
+        <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <div class="email-container">
+                <a href="mailto:bogdanmaidanskii@gmail.com" class="contact-value">bogdanmaidanskii@gmail.com</a>
+                <button onclick="copyEmail()" class="copy-btn" title="Copiază email">
+                    <i data-lucide="copy"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <a href="mailto:bogdan@example.com" class="contact-btn">
+        <span data-i18n="contact.button">Trimite un mesaj</span>
+        <span>→</span>
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Bogdan Maidanschi</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
